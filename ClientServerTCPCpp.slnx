@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MessageClient/MessageClient.vcxproj" Id="9b9d243b-fe78-4aa2-9829-f21daa2b0981" />
+  <Project Path="MessageServer/MessageServer.vcxproj" Id="810723c8-d681-418d-bf40-3afe4e76c3a6" />
+</Solution>
